@@ -949,9 +949,6 @@ See the [LICENSE](LICENSE) file for details.
 
 https://github.com/Ravinuthala-Venkata-Siva-Prasad/Enterprise-Advanced-RAG
 
-**Live Application:**
-
-http://3.27.213.85
 
 ---
 
