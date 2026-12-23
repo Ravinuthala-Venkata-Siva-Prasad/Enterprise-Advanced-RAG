@@ -1,4 +1,4 @@
-# Enterprise Advanced RAG
+# Enterprise Advanced RAG 
 ### AI-Powered Enterprise Document Intelligence Using Hybrid Retrieval and Generative AI
 
 [![Enterprise Advanced RAG CI](https://github.com/Ravinuthala-Venkata-Siva-Prasad/Enterprise-Advanced-RAG/actions/workflows/ci.yml/badge.svg)](https://github.com/Ravinuthala-Venkata-Siva-Prasad/Enterprise-Advanced-RAG/actions)
